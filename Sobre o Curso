@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Terceiro Setor em Ação – Capacitação para Transparência e Impacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2A6F97",
+            "background-light": "#F5F5F5",
+            "background-dark": "#1a1a1a",
+            "text-light": "#333333",
+            "text-dark": "#F5F5F5",
+            "card-light": "#FFFFFF",
+            "card-dark": "#2c2c2c",
+            "border-light": "#e0e0e0",
+            "border-dark": "#444444",
+            "secondary-text-light": "#666666",
+            "secondary-text-dark": "#b0b0b0",
+            "accent": "#E76F51",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-5xl flex-1 px-4 sm:px-6 lg:px-8">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-6 lg:px-10 py-4">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-text-light dark:text-text-dark">Terceiro Setor em Ação</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Sobre Nós</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Cursos</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Parceiros</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Contato</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-accent text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+<span class="truncate">Inscreva-se</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<div class="py-16 sm:py-20 @container">
+<div class="flex flex-col gap-10 px-4 @[864px]:flex-row @[864px]:items-center">
+<div class="flex flex-col gap-6 @[864px]:w-1/2 @[864px]:justify-center">
+<div class="flex flex-col gap-4 text-left">
+<h1 class="text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl text-text-light dark:text-text-dark">
+                    Por que este curso é essencial para o futuro da sua organização?
+                  </h1>
+<h2 class="text-base font-normal leading-normal @[480px]:text-lg text-secondary-text-light dark:text-secondary-text-dark">
+                    Capacitação para Transparência e Impacto: Enfrente os desafios de gestão, comunicação e avaliação com as ferramentas e tendências que moldarão o futuro do terceiro setor.
+                  </h2>
+</div>
+</div>
+<div class="w-full @[864px]:w-1/2">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="Equipe de uma ONG colaborando em uma mesa com laptops e anotações, em um ambiente de escritório iluminado." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFPc_RbPiyv79cNxNl9vyDVeWf0aCdK-VbpdhEX7Ca8PrXdyBKS0BPcU2Q352u1FNJ01GIG03MPzX5fvAvdTbNACS-D-I9cypO_KyLHyUT5bLmckpli8mYxOUiGGT0ftPy0bEak_m89p5T727hDOAedTpNhUB8pw8N8r9xZL2qzYDwXaiGQ4QCcO30072xk1ZibxEx8Xkq7Je_k7XT9SLwS8HspMtqkdJLPD8w50DhdgrDv8BIQou1mW8clE4uUSDqqteHthOUOWZA");'></div>
+</div>
+</div>
+</div>
+<!-- SectionHeader for Challenges -->
+<h2 class="text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-10 text-center text-text-light dark:text-text-dark">Os Desafios que sua ONG Enfrenta</h2>
+<!-- TextGrid for Challenges -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-6 p-4">
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">settings_suggest</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Gestão e Sustentabilidade</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Aprenda a otimizar recursos e garantir a continuidade de suas operações.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">verified_user</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Transparência e Confiança</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Construa uma relação sólida com doadores e a comunidade através de práticas claras.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">campaign</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Comunicação de Impacto</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Comunique suas conquistas de forma eficaz para engajar e inspirar apoiadores.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">monitoring</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Mensuração de Resultados</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Domine as métricas para demonstrar o valor real do seu trabalho.</p>
+</div>
+</div>
+</div>
+<!-- FeatureSection for Trends -->
+<div class="flex flex-col gap-10 px-4 py-16 sm:py-20 @container">
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl @[480px]:font-black @[480px]:tracking-[-0.033em]">
+                Preparando-se para o Futuro: Tendências de 2025
+              </h1>
+<p class="text-base font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">
+                O cenário do terceiro setor está em constante evolução. Nosso curso integra as tendências mais recentes para manter sua organização relevante e à frente.
+              </p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-6">
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">devices</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Transformação Digital</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Incorpore ferramentas digitais para otimizar processos e ampliar seu alcance.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">psychology</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Inteligência Artificial para Impacto</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Utilize IA para analisar dados, personalizar a comunicação e maximizar resultados.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">groups</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">Diversidade, Equidade e Inclusão</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Promova um ambiente mais justo e inclusivo, refletindo os valores da sua causa.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col items-start">
+<span class="material-symbols-outlined text-primary text-4xl">volunteer_activism</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold leading-tight">A Nova Era da Filantropia</h3>
+<p class="text-sm font-normal leading-normal text-secondary-text-light dark:text-secondary-text-dark">Entenda a filantropia baseada em confiança e as novas formas de engajamento.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Partnership Section -->
+<div class="py-16 sm:py-20 bg-primary/10 dark:bg-primary/20 rounded-xl my-10">
+<div class="px-6 lg:px-12 flex flex-col md:flex-row items-center gap-8 md:gap-12">
+<div class="flex-shrink-0">
+<img alt="Logo Instituto Vakinha" class="h-12 md:h-16 filter invert dark:invert-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8aLuzgSAovR1rvwcYYndgTnqR1XCyXU_sYDif0mAAJENkK3qnHEDBoelUEIOYgLn9aHVDaSUBhV06ktx9c9uuNBql8OmSRmtIw4pZ-N4PaYTPDhQVBAa22G5NkB-L0KH_moHPNps4O6uYhrioMNHuGL9R0gW0AmLcHE3vCQfLNpzoGJBv7d6KcXW6POAV8D33O7jkijUXiewacn0g9YuoBDN0c1K3roS2fcd54tu8djptU3y5VSsGBWo0MygFqDedhnhoWRxtLYNh"/>
+</div>
+<div class="text-center md:text-left">
+<h2 class="text-2xl md:text-3xl font-bold leading-tight mb-3">Unindo Forças para Ampliar o Alcance</h2>
+<p class="text-base text-secondary-text-light dark:text-secondary-text-dark">A parceria com o Instituto Vakinha potencializa nossa missão, conectando organizações a uma das maiores plataformas de financiamento coletivo do Brasil e fortalecendo o ecossistema de impacto social.</p>
+</div>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="text-center py-16 sm:py-20 px-4">
+<h2 class="text-3xl font-bold mb-4">Pronto para transformar sua organização?</h2>
+<p class="max-w-2xl mx-auto mb-8 text-secondary-text-light dark:text-secondary-text-dark">Nosso curso oferece as ferramentas e o conhecimento que você precisa para navegar pelos desafios atuais e futuros, maximizando o impacto da sua causa.</p>
+<button class="flex mx-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-accent text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+<span class="truncate">Veja a Grade Curricular Completa</span>
+</button>
+</div>
+<!-- Footer -->
+<footer class="border-t border-border-light dark:border-border-dark mt-10 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-4">
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark">© 2024 Terceiro Setor em Ação. Todos os direitos reservados.</p>
+<div class="flex gap-6">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Termos de Serviço</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Política de Privacidade</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
